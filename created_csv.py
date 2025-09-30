@@ -2,6 +2,7 @@
 import pandas as pd
 
 data = {
+    'name'
     'category': ['Образование', 'Работа', 'Здоровье']
 }
 
