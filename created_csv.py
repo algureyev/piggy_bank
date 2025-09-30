@@ -1,13 +1,13 @@
 # разовый файл для создания csv
 import pandas as pd
 
-# data = {
-#     'category': ['Образование', 'Работа', 'Здоровье']
-#}
-#
-# df = pd.DataFrame(data)
-# df.to_csv('category.csv', index=False)
+data = {
+    'category': ['Образование', 'Работа', 'Здоровье']
+}
 
-df = pd.read_csv('category.csv')
+df = pd.DataFrame(data)
+df.to_csv('category.csv', index=False)
+
+#df = pd.read_csv('category.csv')
 
 print(df)
